@@ -1,0 +1,30 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Local system/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local credentials/configuration
+.env
+.env.*
+!.env.example
+*.log
+
+# Include the three files used by the Wikipedia demo
+/precomputed_data/*
+!/precomputed_data/avgdl.pkl
+!/precomputed_data/docs.pkl
+!/precomputed_data/idf_values.pkl
+
+# Local model caches
+/.cache/
+/models/

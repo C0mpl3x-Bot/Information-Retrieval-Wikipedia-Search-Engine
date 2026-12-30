@@ -1,0 +1,8 @@
+# Direct dependencies inferred from source; validate compatible versions in your environment.
+flask
+datasets
+nltk
+torch
+transformers
+tqdm
+accelerate
